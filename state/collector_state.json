@@ -5,11 +5,12 @@
     "data/hourly/2026-12-04_btc_usd_hourly_d10.csv"
   ],
   "last_minute_files_written": [
-    "data/minute/2026-12-04_btc_usd_d10.csv"
+    "data/minute/2026-12-04_btc_usd_d10.csv",
+    "data/minute/2026-12-05_btc_usd_d10.csv"
   ],
   "last_product_id": "BTC-USD",
   "last_successful_samples": 60,
-  "last_window_end_utc": "2026-12-04T17:45:49.299271Z",
-  "last_window_id": "btc_usd_d10_20261204T164649Z",
-  "last_window_start_utc": "2026-12-04T16:46:49.179223Z"
+  "last_window_end_utc": "2026-12-05T00:42:22.053759Z",
+  "last_window_id": "btc_usd_d10_20261204T234321Z",
+  "last_window_start_utc": "2026-12-04T23:43:21.965334Z"
 }
