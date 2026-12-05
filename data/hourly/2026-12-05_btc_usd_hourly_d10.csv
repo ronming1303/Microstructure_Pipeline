@@ -1,0 +1,2 @@
+window_id,window_start_utc,window_end_utc,product_id,depth,target_samples,successful_samples,failed_samples,imbalance_mean,imbalance_median,imbalance_min,imbalance_max,bid_volume_mean,ask_volume_mean,notes
+btc_usd_d10_20261205T070826Z,2026-12-05T07:08:26.975214Z,2026-12-05T08:07:27.024123Z,BTC-USD,10,60,60,0,0.001218335801,-0.031998786532,-0.993409946624,0.997068981153,0.6018561375,0.787207186833,hourly window sampler; minute rows are collected live during the run
