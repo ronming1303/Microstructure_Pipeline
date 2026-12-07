@@ -2,15 +2,14 @@
   "last_depth": 10,
   "last_failed_samples": 0,
   "last_hourly_files_written": [
-    "data/hourly/2026-12-06_btc_usd_hourly_d10.csv"
+    "data/hourly/2026-12-07_btc_usd_hourly_d10.csv"
   ],
   "last_minute_files_written": [
-    "data/minute/2026-12-06_btc_usd_d10.csv",
     "data/minute/2026-12-07_btc_usd_d10.csv"
   ],
   "last_product_id": "BTC-USD",
   "last_successful_samples": 60,
-  "last_window_end_utc": "2026-12-07T00:07:56.637622Z",
-  "last_window_id": "btc_usd_d10_20261206T230856Z",
-  "last_window_start_utc": "2026-12-06T23:08:56.589828Z"
+  "last_window_end_utc": "2026-12-07T08:30:41.235077Z",
+  "last_window_id": "btc_usd_d10_20261207T073141Z",
+  "last_window_start_utc": "2026-12-07T07:31:41.096869Z"
 }
