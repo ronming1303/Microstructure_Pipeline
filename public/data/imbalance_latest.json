@@ -1,23 +1,23 @@
 {
   "latest_minute": {
-    "collected_at_utc": "2026-12-24T02:14:49.958327Z",
+    "collected_at_utc": "2026-12-24T09:33:49.236838Z",
     "product_id": "BTC-USD",
     "depth": 10,
-    "imbalance": -0.980253908724,
-    "mid_price": 47193.655,
-    "spread_bps": 0.002118928912,
+    "imbalance": 0.821138570911,
+    "mid_price": 48211.675,
+    "spread_bps": 0.002074186388,
     "status": "ok"
   },
   "latest_hourly": {
-    "window_start_utc": "2026-12-24T01:15:49.958195Z",
-    "window_end_utc": "2026-12-24T02:14:50.013640Z",
+    "window_start_utc": "2026-12-24T08:34:49.236727Z",
+    "window_end_utc": "2026-12-24T09:33:49.319081Z",
     "product_id": "BTC-USD",
     "depth": 10,
     "successful_samples": 60,
     "failed_samples": 0,
-    "imbalance_mean": -0.201734130159,
-    "imbalance_median": -0.535867520296,
-    "imbalance_min": -0.996856301184,
-    "imbalance_max": 0.997725185862
+    "imbalance_mean": -0.17337206809,
+    "imbalance_median": -0.642634153083,
+    "imbalance_min": -0.99766589323,
+    "imbalance_max": 0.998203728915
   }
 }
