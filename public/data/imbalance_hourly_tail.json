@@ -1,15 +1,6 @@
 {
   "points": [
     {
-      "window_start_utc": "2026-11-04T08:52:28.556378Z",
-      "window_end_utc": "2026-11-04T09:51:28.696912Z",
-      "imbalance_mean": 0.156299169952,
-      "imbalance_median": 0.149575887197,
-      "imbalance_min": -0.746142072453,
-      "imbalance_max": 0.80049931926,
-      "successful_samples": 60
-    },
-    {
       "window_start_utc": "2026-11-04T16:58:55.799950Z",
       "window_end_utc": "2026-11-04T17:57:55.890899Z",
       "imbalance_mean": -0.188287316609,
@@ -1510,6 +1501,15 @@
       "imbalance_median": 0.100550257926,
       "imbalance_min": -0.998056591664,
       "imbalance_max": 0.999125166389,
+      "successful_samples": 60
+    },
+    {
+      "window_start_utc": "2026-12-30T03:22:08.464971Z",
+      "window_end_utc": "2026-12-30T04:21:08.536684Z",
+      "imbalance_mean": -0.138545163633,
+      "imbalance_median": -0.423747820974,
+      "imbalance_min": -0.996750397735,
+      "imbalance_max": 0.996439957424,
       "successful_samples": 60
     }
   ]
